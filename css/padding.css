@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.left , .right{
+   
+    width: 100px;
+    height: 100px;
+    border: 2px solid red;
+    border-radius: 10px 5px 20px 0px;
+    border-style: dashed;
+
+
+}
+.left {
+    background-color: blueviolet;
+    padding: 25px;
+    margin: 5px;
+}
+
+
+.left:hover,
+.right:hover {
+    background-color: aquamarine;
+    font-size: 40px;
+}
+
+.right {
+    background-color: brown;
+    padding-left: 10px;
+    padding-right: 25px;
+    padding-bottom: 5px;
+    padding-top: 12px;
+}

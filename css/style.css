@@ -1,0 +1,36 @@
+body {
+    /*background-color : rgb (219 , 219 ,219 ) ; */
+    background-image:url(My-District/images/Himchori.webp);
+    background-repeat : no-repeat ;
+    background-position : Center;
+    background-size : Cover;
+}
+
+    h1{
+        color: red;
+        text-transform: lowercase;
+        text-align: center;
+        letter-spacing: 5 px;
+        font-size: 45 px;
+        text-shadow: 20 px;
+    }
+
+    <style>
+        h2 {
+            color: aqua;
+            background-color: burlywood;
+            font-size: 50px;
+        }
+
+        .h3-style1 {
+            font-size: 30 px;
+            color: green;
+            background-color: goldenrod;
+        }
+
+        #Rohim {
+            color: blueviolet;
+        }
+
+
+    </style>
